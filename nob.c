@@ -68,7 +68,6 @@ int main(int argc, char **argv)
                "-L" BUILD_FOLDER "raylib",
                "-lraylib",
                "-lm",
-               "-g",
                "-std=c++26");
 
     if (!cmd_run_sync_and_reset(&cmd))
